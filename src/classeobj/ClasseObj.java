@@ -9,8 +9,10 @@ public class ClasseObj {
         Scanner sc = new Scanner(System.in);
         Retangulo r = new Retangulo();
         Triangulo t = new Triangulo();
+        Quadrado q = new Quadrado();
         
-        System.out.println("Calculos Geometricos \nDeseja acessar retangulo ou o triangulo? (R/T) ");
+        System.out.println("***************Calculos Geometricos****************");
+        System.out.println("Deseja acessar qual figura? \n(R)etangulo, (T)riangulo ou (Q)uadrado");
         String resposta = sc.nextLine();
 
         switch (resposta.toUpperCase()) {
@@ -40,7 +42,15 @@ public class ClasseObj {
                 }else{
                     break;
                 }
+            
+            case "Q":
+                System.out.print("qual o lado do quadrado: ");
+                q.lado = sc.nextDouble();
                 
+                System.out.println("A area do Quadrado é: "+ q.areaQuadrado());
+                System.out.println("O perimetro do Quadrado é: "+ q.perimetroQuadrado());
+                System.out.println("A diagonal do Quadrado é: "+ q.diagonalQuadrado());
+                break;
             default:
                 System.out.println("Resposta invalida");
         }
