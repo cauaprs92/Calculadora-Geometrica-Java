@@ -1,5 +1,4 @@
 package classeobj;
-import java.util.Scanner;
 
 public class Retangulo {
    public double lado;
