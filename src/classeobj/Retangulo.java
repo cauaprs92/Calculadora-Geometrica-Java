@@ -1,9 +1,14 @@
 package classeobj;
 
 public class Retangulo {
-   public double lado;
-   public double altura;
+
+   private double lado;
+   private double altura;
    
+   public Retangulo(double lado, double altura){
+        this.lado = lado;
+        this.altura = altura;
+   }
    public double area(){
        return lado * altura;
    }
