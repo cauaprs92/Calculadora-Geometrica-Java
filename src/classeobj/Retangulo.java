@@ -9,15 +9,15 @@ public class Retangulo {
         this.lado = lado;
         this.altura = altura;
    }
-   public double area(){
+   public double areaRetangulo(){
        return lado * altura;
    }
    
-   public double perimetro(){
+   public double perimetroRetangulo(){
        return (lado*2) + (altura*2);
    }
    
-   public double diagonal(){
+   public double diagonalRetangulo(){
        return Math.sqrt(lado*lado + altura*altura);
    }
 }

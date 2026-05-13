@@ -9,7 +9,7 @@ public class ClasseObj {
         Scanner sc = new Scanner(System.in);
         
         System.out.println("***************Calculos Geometricos****************");
-        System.out.println("Deseja acessar qual figura? \n(R)etangulo, (T)riangulo ou (Q)uadrado");
+        System.out.println("Deseja acessar qual figura? \n(R)etangulo, (T)riangulo, (Q)uadrado ou (C)irculo");
         String resposta = sc.nextLine();
 
         switch (resposta.toUpperCase()) {
@@ -20,9 +20,9 @@ public class ClasseObj {
                 double lr = sc.nextDouble();
                 Retangulo r = new Retangulo(lr, ar);
                 
-                System.out.println("A area do Retangulo é: "+ r.area());
-                System.out.println("O perimetro do Retangulo é: "+ r.perimetro());
-                System.out.println("A diagonal do Retangulo é: "+ r.diagonal());
+                System.out.println("A area do Retangulo é: "+ r.areaRetangulo());
+                System.out.println("O perimetro do Retangulo é: "+ r.perimetroRetangulo());
+                System.out.println("A diagonal do Retangulo é: "+ r.diagonalRetangulo());
                 break;
             case "T":
                 System.out.print("qual a base do triangulo: ");
@@ -50,6 +50,14 @@ public class ClasseObj {
                 System.out.println("A area do Quadrado é: "+ a.areaQuadrado());
                 System.out.println("O perimetro do Quadrado é: "+ a.perimetroQuadrado());
                 System.out.println("A diagonal do Quadrado é: "+ a.diagonalQuadrado());
+                break;
+            case "C":
+                System.out.print("qual o raio do circulo: ");
+                double c = sc.nextDouble();
+                Circulo b = new Circulo(c);
+
+                System.out.println("A area do Circulo é: "+ b.areaCirculo());
+                System.out.println("O perimetro do Circulo é: "+ b.perimetroCirculo());
                 break;
             default:
                 System.out.println("Resposta invalida");
